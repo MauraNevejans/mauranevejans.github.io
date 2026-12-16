@@ -3,8 +3,7 @@ layout: default
 title: Blog
 ---
 
-[Home](/) | [Blog](/blog) | [Research](/research) | [Bio](/bio) | [Contact](/contact)
-
+On this page, you'll find some links to blogs I wrote about my research! 
 
 [Psychology Today Blog: Human See, Human Do: We Imitate, Even if Others Dislike It (EN)]([https://link-one](https://www.psychologytoday.com/us/blog/spontaneous-thoughts/202409/human-see-human-do-we-imitate-even-if-others-dislike-it)https://www.psychologytoday.com/us/blog/spontaneous-thoughts/202409/human-see-human-do-we-imitate-even-if-others-dislike-it){: .btn }
 
