@@ -1,0 +1,42 @@
+---
+---
+
+@import "{{ site.theme }}";
+
+/* Header banner: pale pink with brown text */
+.page-header {
+  background-color: #f7d9d3;
+  background-image: none;
+}
+.project-name,
+.project-tagline {
+  color: #8b4a2b;
+}
+
+/* Page background */
+body {
+  background-color: #fdf3f1;
+}
+
+/* Headings and links in brown */
+h1, h2, h3, h4 {
+  color: #8b4a2b;
+}
+a {
+  color: #8b4a2b;
+}
+a:hover {
+  color: #5e2f18;
+}
+
+/* Header button, if you add one */
+.btn {
+  color: #8b4a2b;
+  background-color: #f7d9d3;
+  border-color: #8b4a2b;
+}
+
+/* Footer */
+.site-footer {
+  color: #8b4a2b;
+}
