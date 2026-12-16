@@ -15,7 +15,7 @@ Here, you can find a list of scientific publications I'm a co-author on. If avai
 
   Want to know more about this research? Watch the presentation about the first experiment [here](https://www.youtube.com/watch?v=ZEI87dXV0rM){: target="_blank" rel="noopener"}
 
-  Click the following links to see the posters: [Experiment 1](https://sama.ugent.be/posters/poster_MMDLC_SCW.pdf){: target="_blank" rel="noopener"} | [Experiment 2](https://sama.ugent.be/posters/poster_deicticsandtraits_exp2.pdf){: target="_blank" rel="noopener"}
+  Click the following links to see the posters: [Experiment 1](https://sama.ugent.be/posters/poster_MMDLC_SCW.pdf){: target="_blank" rel="noopener"} or [Experiment 2](https://sama.ugent.be/posters/poster_deicticsandtraits_exp2.pdf){: target="_blank" rel="noopener"}
 
 
 
