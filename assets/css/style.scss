@@ -149,3 +149,31 @@ body, h1, h2, h3, h4, h5, h6, .btn, .project-name, .project-tagline {
     height: 180px;
   }
 }
+
+
+.bio-head {
+  display: flex;
+  gap: 1.5rem;
+  align-items: flex-start;
+  border-radius: 0.5rem;
+  padding: 1.25rem;
+  margin-bottom: 1.5rem;
+}
+.bio-head img {
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  object-fit: cover;
+  flex-shrink: 0;
+  object-position: center;
+}
+.bio-head-text h1 {
+  margin-top: 0;
+  margin-bottom: 0.5rem;
+}
+.bio-head-text h2 {
+  margin-bottom: 0.75rem;
+}
+
+
+
