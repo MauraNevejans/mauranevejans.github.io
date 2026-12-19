@@ -13,8 +13,6 @@ On this page, you'll find some links to blogs I wrote about my research!
     <a href="https://www.psychologytoday.com/us/blog/spontaneous-thoughts/202409/human-see-human-do-we-imitate-even-if-others-dislike-it" class="btn" target="_blank">Read the blog on Psychology Today</a>
   </div>
 </div>
-&nbsp;
-<p></p>
 <div class="blog-card">
   <img src="/assets/images/blog_image_eos1.jpg" alt="Thumbnail for blog title image by HONG SONG via Pexels" style="height:150px;">
   <div class="blog-card-text">
