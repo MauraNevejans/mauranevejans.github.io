@@ -4,9 +4,9 @@ title: Bio
 ---
 
 <div class="bio-head">
-  <img src="/assets/images/bio_profile.png" alt="Thumbnail for blog title image by  Mwabonje Ringa via Pexels" style="height:150px;">
+  <img src="/assets/images/bio_profile.png" alt="Profile pic by ArtXpo" style="height:150px;">
   <div class="bio-head-text">
-    <h1>Maura Nevejanst</h1>
+    <h1>Maura Nevejans</h1>
     <h2>Postdoctoral researcher at Ghent University</h2>
   </div>
 </div>
