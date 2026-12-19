@@ -112,3 +112,40 @@ body {
 body, h1, h2, h3, h4, h5, h6, .btn, .project-name, .project-tagline {
   font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", sans-serif;
 }
+
+
+.blog-card {
+  display: flex;
+  gap: 1.5rem;
+  align-items: flex-start;
+  background-color: #fff;
+  border-radius: 0.5rem;
+  box-shadow: 0 2px 8px rgba(139, 74, 43, 0.15);
+  padding: 1.25rem;
+  margin-bottom: 1.5rem;
+}
+.blog-card img {
+  width: 150px;
+  height: 150px;
+  object-fit: cover;
+  border-radius: 0.4rem;
+  flex-shrink: 0;
+}
+.blog-card-text h3 {
+  margin-top: 0;
+  margin-bottom: 0.5rem;
+}
+.blog-card-text p {
+  margin-bottom: 0.75rem;
+}
+
+/* Stack image above text on small screens */
+@media (max-width: 600px) {
+  .blog-card {
+    flex-direction: column;
+  }
+  .blog-card img {
+    width: 100%;
+    height: 180px;
+  }
+}
