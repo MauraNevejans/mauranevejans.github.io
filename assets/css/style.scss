@@ -169,11 +169,23 @@ body, h1, h2, h3, h4, h5, h6, .btn, .project-name, .project-tagline {
 }
 .bio-head-text h1 {
   margin-top: 0;
-  margin-bottom: 0.5rem;
 }
 .bio-head-text h2 {
-  margin-bottom: 0.75rem;
 }
 
+.two-col {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 3rem;
+}
+.two-col .col h2:first-child {
+  margin-top: 0;
+}
 
-
+/* Stack the columns on small screens */
+@media (max-width: 700px) {
+  .two-col {
+    grid-template-columns: 1fr;
+    gap: 1rem;
+  }
+}
