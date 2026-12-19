@@ -36,5 +36,15 @@ Binnen de universiteit begeleid ik masterproefstudenten en ben ik één van de l
 </div>
 </div>
 
+## Some Links
+[LinkedIn](https://www.linkedin.com/in/maura-nevejans-01066b201/){: target="_blank" rel="noopener"}
+
+[ResearchGate](https://www.researchgate.net/directory/profiles){: target="_blank" rel="noopener"}
+
+[OSF](https://osf.io/3je8u/){: target="_blank" rel="noopener"}
+
+[BlueSky](https://bsky.app/profile/mauranevejans.bsky.social){: target="_blank" rel="noopener"}
+
+
 
 
