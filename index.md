@@ -1,10 +1,17 @@
 # Hi there! 
 
-This website is **very much** under construction at the moment, so you must have stumbled upon it by accident! When ready, this will become one (digital) place for everything related to my research: links to social media pages, blogs, presentations, papers, and data. That's it. Nothing more. Nothing less.
+<div class="two-col">
+<div class="col" lang="en" markdown="1">
 
-I still have to migrate most of it from the original Wix-site, so not much to see here. 
+## English
 
-Have a lovely day! 
+This simple site is a (digital) storage for everything related to my research: links to social media pages, blogs, presentations, papers, and data. That's it. Nothing more. Nothing less.
 
-Best, 
-Maura
+</div>
+<div class="col" lang="nl" markdown="1">
+
+## Nederlands
+
+Deze website is een (online) plek voor alles wat met mijn onderzoek te maken heeft: linkjes naar profielen, blogs, presentaties, referenties en data. Dit is het dan. Niet meer. Niet minder. 
+
+</div></div>
