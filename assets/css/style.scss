@@ -8,7 +8,10 @@
   background-color: #f7d9d3;
   background-image: none;
   padding: 2rem 1rem;
+  text-align: center;
 }
+
+
 .project-name,
 .project-tagline {
   color: #8b4a2b;
@@ -56,9 +59,7 @@ a:hover {
   color: #fdf3f1;
 }
 
-.page-header {
-  text-align: center;
-}
+
 .site-nav {
   display: flex;
   flex-wrap: wrap;
